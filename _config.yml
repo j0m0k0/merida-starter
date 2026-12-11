@@ -1,6 +1,7 @@
 theme: jekyll-theme-merida
 
 baseurl: "" # the subpath of your site, e.g. /blog
+merida_variant: vanilla # vanilla or hacker
 
 permalink: /blog/:slug/
 
